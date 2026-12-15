@@ -16,11 +16,10 @@ jobs:
         with:
           arch: x64
 
-      - name: Download Script Hook V SDK
+      - name: Get Script Hook V SDK
         shell: pwsh
         run: |
-          Invoke-WebRequest -Uri "https://www.dev-c.com/files/ScriptHookV_SDK_1.0.617.1a.zip" -OutFile "sdk.zip"
-          Expand-Archive -Path "sdk.zip" -DestinationPath "sdk" -Force
+          git clone --depth 1 https://github.com/Nochala/DynamicTrafficColors.git sdk
 
       - name: Compile SMGDirtbikeCannon.asi
         shell: cmd
