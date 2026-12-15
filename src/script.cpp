@@ -23,7 +23,7 @@ namespace
     void ShowNotification(const char* text)
     {
         UI::_SET_NOTIFICATION_TEXT_ENTRY("STRING");
-        UI::ADD_TEXT_COMPONENT_SUBSTRING_PLAYER_NAME(const_cast<char*>(text));
+        invoke<Void>(0x6C188BE134E074AA, const_cast<char*>(text));
         UI::_DRAW_NOTIFICATION(FALSE, FALSE);
     }
 
